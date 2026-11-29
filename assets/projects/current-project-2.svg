@@ -19,7 +19,7 @@
         fill: #a6adc8;
       }
     </style>
-    <linearGradient id="top-bar-proj-2-sandbox" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="top-bar-proj-2-sqlavance" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#5b2c6f" />
       <stop offset="65%" stop-color="#cba6f7" />
       <stop offset="100%" stop-color="#ffffff" />
@@ -30,18 +30,17 @@
         fill="#11111b" stroke="#313244" stroke-width="1.5" />
 
   <rect x="1" y="1" width="413" height="4" rx="2"
-        fill="url(#top-bar-proj-2-sandbox)" />
+        fill="url(#top-bar-proj-2-sqlavance)" />
 
-  <text x="20" y="38" class="repo-title">sandbox</text>
+  <text x="20" y="38" class="repo-title">sql_avance</text>
   <text x="20" y="65" class="repo-meta">
-    <tspan x="20" dy="0">A place where I put my old projects and code</tspan>
-    <tspan x="20" dy="17">snippets.</tspan>
+    <tspan x="20" dy="0">Active public project.</tspan>
   </text>
 
   <circle cx="26" cy="138" r="5" fill="#cba6f7" />
-  <text x="38" y="142" class="repo-meta">PHP</text>
+  <text x="38" y="142" class="repo-meta">Code</text>
 
   <text x="395" y="142" text-anchor="end" class="repo-meta">
-    ★ 0 · 2026-11-17
+    ★ 0 · 2026-11-20
   </text>
 </svg>
