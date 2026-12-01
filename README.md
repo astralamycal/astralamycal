@@ -6,11 +6,11 @@
 
 <!-- CURRENT_PROJECTS:START -->
 <div align="center">
-  <a href="https://github.com/astralamycal/kekommiam">
-    <img src="assets/projects/current-project-1.svg" alt="kekommiam" />
+  <a href="https://github.com/astralamycal/ashes_and_steam">
+    <img src="assets/projects/current-project-1.svg" alt="ashes_and_steam" />
   </a>
-  <a href="https://github.com/astralamycal/sql_avance">
-    <img src="assets/projects/current-project-2.svg" alt="sql_avance" />
+  <a href="https://github.com/astralamycal/kekommiam">
+    <img src="assets/projects/current-project-2.svg" alt="kekommiam" />
   </a>
 </div>
 <!-- CURRENT_PROJECTS:END -->
