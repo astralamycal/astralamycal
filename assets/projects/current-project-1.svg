@@ -38,9 +38,9 @@
   </text>
 
   <circle cx="26" cy="138" r="5" fill="#cba6f7" />
-  <text x="38" y="142" class="repo-meta">JavaScript</text>
+  <text x="38" y="142" class="repo-meta">TypeScript</text>
 
   <text x="395" y="142" text-anchor="end" class="repo-meta">
-    ★ 0 · 2026-11-30
+    ★ 0 · 2026-12-02
   </text>
 </svg>
